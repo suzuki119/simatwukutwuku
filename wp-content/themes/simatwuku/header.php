@@ -43,6 +43,7 @@
 
 
 <body <?php body_class(); ?>>
+    <?php get_template_part('notice-domain'); ?>
     <header class="header">
         <div class="header__inner">
             <a href="<?php echo home_url('/'); ?>" class="header__logo">

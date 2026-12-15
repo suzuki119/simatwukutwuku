@@ -282,3 +282,11 @@ function simatwuku_add_json_ld()
     echo "\n" . '</script>' . "\n";
 }
 add_action('wp_head', 'simatwuku_add_json_ld');
+
+// ドメイン移転に伴い、このサイトは検索結果に出さない（noindex）
+function simatwuku_noindex($robots)
+{
+    $robots['noindex'] = true;
+    return $robots;
+}
+add_filter('wp_robots', 'simatwuku_noindex');
